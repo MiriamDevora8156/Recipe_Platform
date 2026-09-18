@@ -1,3 +1,5 @@
+<div align="center">
+
 # Recipe Platform
 
 **Backend API** לפלטפורמת שיתוף מתכונים — ניהול משתמשים, מתכונים ודירוגים, בארכיטקטורת שכבות (Layered Architecture).
@@ -8,6 +10,8 @@
 ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-ORM-D71F00?style=for-the-badge&logo=sqlite&logoColor=white)
 ![JWT](https://img.shields.io/badge/JWT-Auth-black?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white)
+
+</div>
 
 > ריפו זה מכיל את שכבת השרת (Backend) בלבד. צד הלקוח (Frontend) טרם פותח.
 
